@@ -1,0 +1,18 @@
+{
+  "case_details": {
+    "case_id": "CASE_001",
+    "case_name": "Kesavananda Bharati vs State of Kerala",
+    "year": 1973
+  },
+  "nodes": [
+    { "id": "CASE_001", "label": "Kesavananda Bharati", "type": "case" },
+    { "id": "CASE_010", "label": "Golaknath vs State of Punjab", "type": "case" },
+    { "id": "JUDGE_001", "label": "Justice S. M. Sikri", "type": "judge" },
+    { "id": "LAW_001", "label": "Article 368", "type": "law" }
+  ],
+  "edges": [
+    { "source": "CASE_001", "target": "CASE_010", "relation": "CITES" },
+    { "source": "CASE_001", "target": "JUDGE_001", "relation": "DECIDED_BY" },
+    { "source": "CASE_001", "target": "LAW_001", "relation": "APPLIES" }
+  ]
+}

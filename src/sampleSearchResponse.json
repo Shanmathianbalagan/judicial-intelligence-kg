@@ -1,0 +1,16 @@
+{
+  "results": [
+    {
+      "case_id": "CASE_001",
+      "case_name": "Kesavananda Bharati vs State of Kerala",
+      "court": "Supreme Court of India",
+      "year": 1973
+    },
+    {
+      "case_id": "CASE_002",
+      "case_name": "Maneka Gandhi vs Union of India",
+      "court": "Supreme Court of India",
+      "year": 1978
+    }
+  ]
+}
